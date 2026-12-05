@@ -1,8 +1,8 @@
 # Public GWAS, metabolomics and oculomics resources
 
-This catalogue points to the source repositories and describes the files currently present in the dedicated RetiSEM causal/MR workspace, plus datasets referenced in its ethics-source notes. It is not a scan of unrelated computer folders or every public dataset worldwide. **It is an index, not a data dump.** The profile repository contains metadata and links only; it does not redistribute the large association files, participant-level records or clinical images.
+This catalogue points to the source repositories and describes the files currently present in the dedicated RetiSEM causal/MR workspace, plus datasets referenced in its ethics-source notes. It is not a scan of unrelated computer folders or every public dataset worldwide. **It is an index, not a data dump.** This repository contains metadata, the explanatory figure and source links; it does not redistribute the large association files, participant-level records or clinical images.
 
-**Snapshot: 23 November 2026.** “Present locally” means files are in the research workspace, not in this GitHub profile repository. Dataset access, licences and terms are set by each source and should be checked before reuse.
+**Snapshot: 23 November 2026.** “Present locally” means files are in the research workspace, not in this GitHub repository. Dataset access, licences and terms are set by each source and should be checked before reuse.
 
 ## What is available
 
