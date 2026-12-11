@@ -27,3 +27,9 @@ Study_workflow_and_supplements.md
 *.svg
 *.html
 !work/paper/atlas_template.html
+
+# Navigation icons used by the public README.
+!/assets/readme/fundus-oct.svg
+!/assets/readme/lipid-models.svg
+!/assets/readme/mr-assumptions.svg
+!/assets/readme/disease-outcomes.svg

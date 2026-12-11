@@ -1,8 +1,19 @@
 # Retinal imaging, circulating lipids and macular disease
 
+[![Anatomical overview of the retinal, circulating lipid and heart analyses, with cohort comparisons and the exploratory coronary result.](assets/readme/retinal-mr-overview.webp)](assets/readme/retinal-mr-overview.webp)
+
+<p>
+  <a href="WORKFLOW.md#data-sources-and-phenotype-identity"><img src="assets/readme/fundus-oct.svg" width="130" height="28" alt="Fundus &amp; OCT"></a>
+  <a href="work/retina_panel/fit_panel.R"><img src="assets/readme/lipid-models.svg" width="120" height="28" alt="Lipid models"></a>
+  <a href="WORKFLOW.md#instrument-assumptions-and-interpretation"><img src="assets/readme/mr-assumptions.svg" width="150" height="28" alt="MR assumptions"></a>
+  <a href="work/eye_screen/screen.R"><img src="assets/readme/disease-outcomes.svg" width="154" height="28" alt="Disease outcomes"></a>
+</p>
+
 This thesis project uses summary-level Mendelian randomization (MR) to ask whether genetically predicted retinal traits are associated with circulating lipids, age-related macular degeneration (AMD) or coronary disease, and whether lipid instruments are associated with retinal imaging traits. The retinal phenotypes include vessel measurements from fundus images and individual layers measured by optical coherence tomography (OCT).
 
 Start with the [study workflow](WORKFLOW.md) for the datasets, allele conventions, analysis order, software, input requirements and replication criteria. All paths below start in `retinal-organ-mr-thesis/`.
+
+## Analysis workflows
 
 | Analysis | Main entry points | What the code estimates or checks |
 |---|---|---|
